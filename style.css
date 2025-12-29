@@ -1,0 +1,159 @@
+* { box-sizing: border-box; }
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: #0B0B45;
+  color: #F1F9EC;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: #191C27;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav .logo {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 40px 40px 20px;
+  max-width: 1100px;
+  margin: auto;
+  gap: 30px;
+}
+
+.text {
+  flex: 1 1 350px;
+}
+
+.text h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.text p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  padding: 12px 26px;
+  border: 1.5px solid #222;
+  background: transparent;
+  border-radius: 30px;
+  text-decoration: none;
+  color: #F1F9EC;
+}
+
+/* IMAGE */
+.image-container {
+  flex: 1 1 350px;
+  display: flex;
+  justify-content: center;
+}
+
+.image-container img {
+  max-width: 90%;
+  border-radius: 12px;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* PRODUCTS */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.product-card {
+  background: #191C27;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 220px;
+}
+
+.image-bg {
+  background: #08121f;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.image-bg img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ABOUT */
+#about p {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+}
+
+/* CONTACT */
+#contact {
+  text-align: center;
+}
+
+#contact p {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    padding: 20px;
+    text-align: center;
+  }
+
+  section {
+    padding: 40px 20px;
+  }
+}
